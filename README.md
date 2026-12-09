@@ -12,8 +12,6 @@
 
 Sou **Desenvolvedor Full Stack na Ravex**, com experiência em desenvolvimento e sustentação de aplicações, construção de APIs REST e integração entre sistemas. Atuo também na investigação de falhas em produção, da análise da causa à validação da correção.
 
-Tenho **experiência em segurança cibernética**, incluindo análise de problemas de comunicação HTTPS/TLS em integrações. Já diagnostiquei falhas de handshake relacionadas ao suporte a SNI em clientes que utilizavam versões antigas do OpenSSL.
-
 ## 🎓 Formação e competências
 
 - **Análise e Desenvolvimento de Sistemas** · Formação concluída
@@ -24,7 +22,7 @@ Tenho **experiência em segurança cibernética**, incluindo análise de problem
 | ⚙️ **Backend** | C#, .NET, ASP.NET Core, Java, Entity Framework Core e APIs REST |
 | 🖥️ **Frontend** | Angular, TypeScript, HTML e CSS |
 | 🗄️ **Banco de dados** | PostgreSQL, SQL Server e MySQL |
-| 🛡️ **Segurança cibernética** | HTTPS/TLS, diagnóstico de falhas de handshake e autenticação JWT |
+| 🛡️ **Conhecimentos complementares** | Segurança cibernética |
 | 🧰 **Ferramentas** | Git, GitHub, Azure, Docker e Postman |
 
 ## ⚡ Projeto em destaque · Pulso I/O
