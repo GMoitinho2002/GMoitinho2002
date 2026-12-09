@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">Gustavo Moitinho — Desenvolvedor Full Stack</title>
+  <desc id="desc">Banner grafite e violeta com traços de circuito.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101220"/><stop offset="1" stop-color="#24163F"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#945CFF"/><stop offset="1" stop-color="#54E4CE"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ABA0DC" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="248" rx="20" fill="url(#background)" stroke="#513883" stroke-width="2"/>
+  <rect x="2" y="2" width="956" height="246" rx="19" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M626 63h51l32 32h63l30-30h70m-246 121h56l39-39h69l29 29h71" stroke="#9D76EF" stroke-width="2" opacity=".65"/>
+    <path d="M652 126h54l33-33h66l24 24h62" stroke="#54E4CE" stroke-width="2" opacity=".7"/>
+    <rect x="744" y="87" width="82" height="82" rx="14" fill="#211A3A" stroke="#AC87FF" stroke-width="2"/>
+    <path d="m771 116-12 12 12 12m28-24 12 12-12 12m-10-28-9 32" stroke="#65E7D4" stroke-width="3"/>
+  </g>
+  <g fill="#65E7D4">
+    <circle cx="652" cy="126" r="4"/><circle cx="891" cy="117" r="4"/>
+  </g>
+  <g fill="#AF8AFB">
+    <circle cx="626" cy="63" r="4"/><circle cx="872" cy="65" r="4"/><circle cx="626" cy="186" r="4"/><circle cx="890" cy="176" r="4"/>
+  </g>
+  <rect x="54" y="54" width="72" height="4" rx="2" fill="url(#accent)"/>
+  <text x="54" y="126" fill="#FAF7FF" font-family="Arial, sans-serif" font-size="56" font-weight="700">Gustavo Moitinho</text>
+  <text x="56" y="176" fill="#D6C5FC" font-family="Arial, sans-serif" font-size="27">Desenvolvedor Full Stack</text>
+</svg>
