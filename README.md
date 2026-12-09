@@ -1,48 +1,66 @@
-<h1 align="center">Gustavo Moitinho</h1>
-<p align="center"><strong>Desenvolvedor Full Stack na Ravex</strong></p>
-<p align="center">C# / .NET &nbsp;·&nbsp; Angular &nbsp;·&nbsp; APIs REST &nbsp;·&nbsp; Integrações</p>
 <p align="center">
-  <a href="https://github.com/GMoitinho2002/PulsoIO"><strong>Explorar o Pulso I/O ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/gustavo-moitinho-3981131a2/">LinkedIn ↗</a>
+  <img src="./assets/profile-banner.svg" width="960" alt="Gustavo Moitinho — Desenvolvedor Full Stack">
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/GMoitinho2002/PulsoIO"><strong>⚡ Pulso I/O</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/gustavo-moitinho-3981131a2/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-Meu trabalho vai da tela ao banco de dados. Na Ravex, desenvolvo aplicações, conecto sistemas via APIs e investigo falhas em produção. Quando uma integração falha, gosto de seguir a requisição de ponta a ponta até entender onde ela quebrou e o que precisa mudar.
+## 💼 Experiência profissional
 
-## ⚡ Pulso I/O
+Sou **Desenvolvedor Full Stack na Ravex**, com experiência em desenvolvimento e sustentação de aplicações, construção de APIs REST e integração entre sistemas. Atuo também na investigação de falhas em produção, da análise da causa à validação da correção.
 
-> Meu principal projeto autoral. Uma aplicação full stack para administrar clientes, ambientes e integrações.
+Tenho **experiência em segurança cibernética**, incluindo análise de problemas de comunicação HTTPS/TLS em integrações. Já diagnostiquei falhas de handshake relacionadas ao suporte a SNI em clientes que utilizavam versões antigas do OpenSSL.
 
-**ASP.NET Core 10** · **Angular 22** · **PostgreSQL** · **Entity Framework Core**
+## 🎓 Formação e competências
 
-| Decisão de engenharia | Como implementei |
-| --- | --- |
-| **Monólito modular** | Identidade e Administração rodam na mesma aplicação, com responsabilidades separadas. |
-| **Persistência por módulo** | Os módulos compartilham uma instância de PostgreSQL e usam schemas e históricos de migrations próprios. |
-| **Controle de acesso** | A API usa JWT, restringe operações administrativas e revoga o acesso de contas desativadas, inclusive em sessões abertas. |
-| **Validação do projeto** | O repositório inclui testes automatizados no backend e comandos para validar o frontend. |
+- **Análise e Desenvolvimento de Sistemas** · Formação concluída
+- **Engenharia de Software** · Em andamento
 
-**[Ver código e instruções para rodar localmente ↗](https://github.com/GMoitinho2002/PulsoIO)**
+| Área | Tecnologias e práticas |
+| :--- | :--- |
+| ⚙️ **Backend** | C#, .NET, ASP.NET Core, Java, Entity Framework Core e APIs REST |
+| 🖥️ **Frontend** | Angular, TypeScript, HTML e CSS |
+| 🗄️ **Banco de dados** | PostgreSQL, SQL Server e MySQL |
+| 🛡️ **Segurança cibernética** | HTTPS/TLS, diagnóstico de falhas de handshake e autenticação JWT |
+| 🧰 **Ferramentas** | Git, GitHub, Azure, Docker e Postman |
 
----
+## ⚡ Projeto em destaque · Pulso I/O
 
-## O que eu uso para construir
+> [!TIP]
+> **[Explore o código e as instruções para rodar o Pulso I/O ↗](https://github.com/GMoitinho2002/PulsoIO)**
 
-| Backend | Frontend | Dados | Ferramentas |
-| --- | --- | --- | --- |
-| C# · .NET · ASP.NET Core · Java · EF Core | Angular · TypeScript · HTML · CSS | PostgreSQL · SQL Server · MySQL | Git · GitHub · Docker · Azure · Postman |
+Projeto autoral para administrar **clientes, ambientes e integrações**, com gestão de usuários e controle de acesso administrativo. Desenvolvido com **ASP.NET Core 10, Angular 22, PostgreSQL e EF Core**.
 
-Formado em **Análise e Desenvolvimento de Sistemas** e cursando **Engenharia de Software**.
+```mermaid
+flowchart LR
+    Web["Interface Angular"] --> API["ASP.NET Core"]
+    API --> ID["Identidade"]
+    API --> Admin["Administração"]
+    ID --> DB[("PostgreSQL")]
+    Admin --> DB
+    classDef frontend fill:#123F45,color:#E4FFFA,stroke:#54E4CE
+    classDef backend fill:#35215A,color:#F8F1FF,stroke:#AC87FF
+    class Web frontend
+    class API,ID,Admin,DB backend
+```
 
 <details>
-<summary><strong>Mais projetos do portfólio</strong></summary>
+<summary><strong>Ver decisões de arquitetura e segurança</strong></summary>
 
-| Projeto | O que você encontra no código |
-| --- | --- |
-| [TaskFlow](https://github.com/GMoitinho2002/taskflow) | Gerenciamento de tarefas por prioridade e status, com Angular e uma API ASP.NET Core documentada no Swagger. |
-| [HelpDesk API](https://github.com/GMoitinho2002/helpdesk-api) | Fluxo de chamados com atribuição de responsáveis, comentários e histórico de atendimento. |
-| [Vehicle Control API](https://github.com/GMoitinho2002/vehicle-control-api) | Registro de posições, consulta de histórico por período e identificação de veículos sem comunicação. |
+- **Monólito modular** com módulos de Identidade e Administração.
+- **Persistência por módulo** com schemas e históricos de migrations separados no mesmo PostgreSQL.
+- **Autenticação JWT** e acesso restrito às operações administrativas. Contas desativadas perdem o acesso inclusive em sessões abertas.
+- **Testes automatizados no backend** e documentação local da API com OpenAPI e Swagger.
 
 </details>
+
+## 📂 Outros projetos
+
+| Projeto | Escopo |
+| :--- | :--- |
+| [**TaskFlow**](https://github.com/GMoitinho2002/taskflow) | Aplicação full stack para gerenciar tarefas por prioridade e status. |
+| [**HelpDesk API**](https://github.com/GMoitinho2002/helpdesk-api) | API de chamados com responsáveis, comentários e histórico. |
+| [**Vehicle Control API**](https://github.com/GMoitinho2002/vehicle-control-api) | API para registrar posições, consultar históricos e identificar veículos sem comunicação. |
