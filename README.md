@@ -1,32 +1,48 @@
-# Gustavo Moitinho
+<h1 align="center">Gustavo Moitinho</h1>
+<p align="center"><strong>Desenvolvedor Full Stack na Ravex</strong></p>
+<p align="center">C# / .NET &nbsp;·&nbsp; Angular &nbsp;·&nbsp; APIs REST &nbsp;·&nbsp; Integrações</p>
+<p align="center">
+  <a href="https://github.com/GMoitinho2002/PulsoIO"><strong>Explorar o Pulso I/O ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gustavo-moitinho-3981131a2/">LinkedIn ↗</a>
+</p>
 
-**Desenvolvedor Full Stack · C# / .NET · Angular**
+---
 
-Trabalho na Ravex com desenvolvimento e sustentação de aplicações, APIs REST e integrações entre sistemas. Sou formado em Análise e Desenvolvimento de Sistemas e curso Engenharia de Software.
+Meu trabalho vai da tela ao banco de dados. Na Ravex, desenvolvo aplicações, conecto sistemas via APIs e investigo falhas em produção. Quando uma integração falha, gosto de seguir a requisição de ponta a ponta até entender onde ela quebrou e o que precisa mudar.
 
-## Projeto principal
+## ⚡ Pulso I/O
 
-### [Pulso I/O](https://github.com/GMoitinho2002/PulsoIO)
+> Meu principal projeto autoral. Uma aplicação full stack para administrar clientes, ambientes e integrações.
 
-Aplicação full stack para administrar clientes, ambientes e integrações. Desenvolvo o projeto como um monólito modular, com módulos de identidade e administração, autenticação via JWT e testes automatizados no backend.
+**ASP.NET Core 10** · **Angular 22** · **PostgreSQL** · **Entity Framework Core**
 
-**Stack** · ASP.NET Core 10, Angular 22, PostgreSQL e Entity Framework Core.
-
-## Tecnologias e ferramentas
-
-| Área | Tecnologias |
+| Decisão de engenharia | Como implementei |
 | --- | --- |
-| Backend | C#, .NET, ASP.NET Core, Java, Entity Framework Core e APIs REST |
-| Frontend | Angular, TypeScript, HTML e CSS |
-| Bancos de dados | PostgreSQL, SQL Server e MySQL |
-| Ferramentas | Git, GitHub, Docker, Azure e Postman |
+| **Monólito modular** | Identidade e Administração rodam na mesma aplicação, com responsabilidades separadas. |
+| **Persistência por módulo** | Os módulos compartilham uma instância de PostgreSQL e usam schemas e históricos de migrations próprios. |
+| **Controle de acesso** | A API usa JWT, restringe operações administrativas e revoga o acesso de contas desativadas, inclusive em sessões abertas. |
+| **Validação do projeto** | O repositório inclui testes automatizados no backend e comandos para validar o frontend. |
 
-## Outros projetos
+**[Ver código e instruções para rodar localmente ↗](https://github.com/GMoitinho2002/PulsoIO)**
 
-- **[TaskFlow](https://github.com/GMoitinho2002/taskflow)** · Aplicação full stack para gerenciar tarefas por prioridade e status, com ASP.NET Core e Angular.
-- **[HelpDesk API](https://github.com/GMoitinho2002/helpdesk-api)** · API para abrir e acompanhar chamados, com atribuição de responsáveis e histórico de atendimento.
-- **[Vehicle Control API](https://github.com/GMoitinho2002/vehicle-control-api)** · API para cadastrar veículos, registrar posições e consultar o histórico por período.
+---
 
-## Contato
+## O que eu uso para construir
 
-[LinkedIn](https://www.linkedin.com/in/gustavo-moitinho-3981131a2/)
+| Backend | Frontend | Dados | Ferramentas |
+| --- | --- | --- | --- |
+| C# · .NET · ASP.NET Core · Java · EF Core | Angular · TypeScript · HTML · CSS | PostgreSQL · SQL Server · MySQL | Git · GitHub · Docker · Azure · Postman |
+
+Formado em **Análise e Desenvolvimento de Sistemas** e cursando **Engenharia de Software**.
+
+<details>
+<summary><strong>Mais projetos do portfólio</strong></summary>
+
+| Projeto | O que você encontra no código |
+| --- | --- |
+| [TaskFlow](https://github.com/GMoitinho2002/taskflow) | Gerenciamento de tarefas por prioridade e status, com Angular e uma API ASP.NET Core documentada no Swagger. |
+| [HelpDesk API](https://github.com/GMoitinho2002/helpdesk-api) | Fluxo de chamados com atribuição de responsáveis, comentários e histórico de atendimento. |
+| [Vehicle Control API](https://github.com/GMoitinho2002/vehicle-control-api) | Registro de posições, consulta de histórico por período e identificação de veículos sem comunicação. |
+
+</details>
